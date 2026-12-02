@@ -1,0 +1,8 @@
+[project]
+name = "comfyui-multiforge"
+description = "Audio editing, waveform preview/playback, Stable Audio 3 inpainting/stitching, and Apollo restoration nodes for ComfyUI"
+version = "1.0.0"
+
+[tool.comfy]
+PublisherId = "multiforge"
+DisplayName = "MultiForge"
