@@ -1,5 +1,7 @@
 # ComfyUI-MultiForge
 
+**English** | [Русский](README_RU.md)
+
 A collection of custom nodes for ComfyUI covering various audio tasks: visual trimming and silence padding, waveform preview/playback, region selection for Stable Audio 3 inpainting/stitching, and audio quality restoration via [Apollo](https://github.com/JusperLee/Apollo).
 
 ---
@@ -8,20 +10,20 @@ A collection of custom nodes for ComfyUI covering various audio tasks: visual tr
 
 ### Loading, Preview & Saving
 * **Load Audio Waveform** — loads audio/video files from the `input` folder (or another selected folder from disk), displaying the waveform with a built-in player. Supports drag-and-drop from File Explorer. *(For video files, there is a practical size limit of ~500 MB, otherwise the browser may run out of memory while decoding the waveform).*
-![Audio Trim & Pad](assets/load_audio.png)
+![Load Audio Waveform](assets/load_audio.png)
 
 * **Preview Audio Waveform** — previews audio with a waveform display without saving to `output` (writes to the `temp` folder). Includes an `AUDIO` passthrough output so it can be placed inline anywhere in the workflow.
-![Audio Trim & Pad](assets/preview_audio.png)
+![Preview Audio Waveform](assets/preview_audio.png)
 
 * **Save Audio Waveform** — saves audio to `flac`, `mp3`, or `opus` with an embedded waveform display and player.
-![Audio Trim & Pad](assets/save_audio.png)
+![Save Audio Waveform](assets/save_audio.png)
 
 ### Editing & Stitching
 * **Audio Trim & Pad** — visual start/end audio trimming and silence padding. Features a bar ruler, `1/4 Bar` snapping, **Auto BPM** detection, and original/total duration outputs.
 ![Audio Trim & Pad](assets/trim_pad.png)
 
 * **SA3 Inpaint / Stitch Region** — a visual timeline for **Stable Audio 3** to select 1 or 2 regeneration regions, align and stitch two tracks (`A` and `B`) by bars, and preview the transition. For the actual inpainting process, it works alongside nodes from the [Stable Audio 3 Editing](https://github.com/pavel-zinchenko/comfyui-stable-audio-3-edit) repository.
-![Audio Trim & Pad](assets/inpaint_stitch.png)
+![SA3 Inpaint / Stitch Region](assets/inpaint_stitch.png)
 
 * **SA3 Inpaint Composite (Lossless)** — blends regenerated segments back into the original track to prevent audio quality loss across repeated regenerations.
 * **SA3 Inpaint Region** — a fixed drop-in replacement for the standard region selection node from the [Stable Audio 3 Editing](https://github.com/pavel-zinchenko/comfyui-stable-audio-3-edit) package.
@@ -46,7 +48,7 @@ A collection of custom nodes for ComfyUI covering various audio tasks: visual tr
 1. Clone this repository into your `ComfyUI/custom_nodes/` folder:
    ```bash
    cd ComfyUI/custom_nodes
-   git clone https://github.com/alexey-solovyov/ComfyUI-MultiForge.git
+   git clone https://github.com/alexey-solovyov/ComfyUI-MultiForge.git 
    ```
 2. Install the dependencies from `requirements.txt` into the Python environment used by your ComfyUI:
    ```bash

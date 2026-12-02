@@ -1,5 +1,7 @@
 # ComfyUI-MultiForge
 
+[English](README.md) | **Русский**
+
 Набор кастомных нод для ComfyUI под разные задачи работы со звуком: визуальная обрезка и добавление тишины, предпросмотр с отображением волны, выбор регионов для инпейнтинга/сшивки треков в Stable Audio 3 и восстановление качества аудио через [Apollo](https://github.com/JusperLee/Apollo).
 
 ---
@@ -8,20 +10,20 @@
 
 ### Загрузка, прослушка и сохранение
 * **Load Audio Waveform** — загрузка аудио/видео из папки `input` (или другой выбранной папки с диска), отображение волны и встроенный плеер. Поддерживает drag-and-drop файлов из проводника. *(Для видео есть ограничение по размеру — не больше ~500 МБ, иначе браузеру может не хватить памяти для декодирования волны).*
-![Audio Trim & Pad](assets/load_audio.png)
+![Load Audio Waveform](assets/load_audio.png)
 
 * **Preview Audio Waveform** — предпросмотр аудио с волной без сохранения в `output` (пишет во временную папку `temp`). Есть сквозной выход `AUDIO`, можно ставить в разрыв цепи.
-![Audio Trim & Pad](assets/preview_audio.png)
+![Preview Audio Waveform](assets/preview_audio.png)
 
 * **Save Audio Waveform** — сохранение аудио в `flac`, `mp3` или `opus` с отображением волны и плеером.
-![Audio Trim & Pad](assets/save_audio.png)
+![Save Audio Waveform](assets/save_audio.png)
 
 ### Редактирование и сшивка
 * **Audio Trim & Pad** — визуальная подрезка аудио и добавление тишины в начале и в конце. Есть шкала тактов (bars), привязка к `1/4 Bar`, автоопределение BPM и вывод исходной/итоговой длительности.
 ![Audio Trim & Pad](assets/trim_pad.png)
 
 * **SA3 Inpaint / Stitch Region** — визуальный таймлайн для **Stable Audio 3**, позволяющий выбрать 1 или 2 региона перегенерации, подогнать и сшить два трека (`A` и `B`) по тактам с предпрослушкой. Для самого инпейнтинга работает в связке с нодами из репозитория [Stable Audio 3 Editing](https://github.com/pavel-zinchenko/comfyui-stable-audio-3-edit).
-![Audio Trim & Pad](assets/inpaint_stitch.png)
+![SA3 Inpaint / Stitch Region](assets/inpaint_stitch.png)
 
 * **SA3 Inpaint Composite (Lossless)** — склейка перегенерированных участков с исходным треком для предотвращения потери качества звука при перегенерациях.
 * **SA3 Inpaint Region** — исправленный аналог стандартной ноды выбора региона из пакета [Stable Audio 3 Editing](https://github.com/pavel-zinchenko/comfyui-stable-audio-3-edit).
