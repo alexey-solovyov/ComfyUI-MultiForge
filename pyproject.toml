@@ -1,8 +1,17 @@
 [project]
 name = "comfyui-multiforge"
-description = "Audio editing, waveform preview/playback, Stable Audio 3 inpainting/stitching, and Apollo restoration nodes for ComfyUI"
+description = "Audio editing, waveform preview, and SA3 inpainting nodes for ComfyUI"
 version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = [
+    "omegaconf",
+    "ml-collections",
+]
+
+[project.urls]
+Repository = "https://github.com/alexey-solovyov/ComfyUI-MultiForge"
 
 [tool.comfy]
-PublisherId = "multiforge"
-DisplayName = "MultiForge"
+PublisherId = "alexey-solovyov"
+DisplayName = "ComfyUI-MultiForge"
+Icon = ""
