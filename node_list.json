@@ -1,0 +1,10 @@
+{
+    "MultiForge_LoadAudioWaveform": "Load Audio Waveform",
+    "MultiForge_PreviewAudioWaveform": "Preview Audio Waveform",
+    "SaveAudioWaveform": "Save Audio Waveform",
+    "MultiForge_AudioTrimPad": "Audio Trim & Pad",
+    "AudioInpaintRegionSelector": "SA3 Inpaint / Stitch Region",
+    "AudioInpaintComposite": "SA3 Inpaint Composite (Lossless)",
+    "MultiForge_SA3InpaintRegion": "SA3 Inpaint Region",
+    "ApolloAudioRestore": "Apollo Audio Restore (44.1kHz)"
+}
