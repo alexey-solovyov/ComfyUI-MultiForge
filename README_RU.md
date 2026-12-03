@@ -4,7 +4,6 @@
 
 Набор кастомных нод для ComfyUI под разные задачи работы со звуком: визуальная обрезка и добавление тишины, предпросмотр с отображением волны, выбор регионов для инпейнтинга/сшивки треков в Stable Audio 3 и восстановление качества аудио через [Apollo](https://github.com/JusperLee/Apollo).
 
----
 
 ## Что внутри (категория `MultiForge/Audio`)
 
@@ -31,7 +30,6 @@
 ### Восстановление качества
 * **Apollo Audio Restore (44.1kHz)** — обёртка для модели [Apollo](https://github.com/JusperLee/Apollo) для восстановления сжатого/испорченного аудио с обработкой по чанкам (для моделей `Standard`, `Medium/Large`, `XL`).
 
----
 
 ## Управление в таймлайне / плеере
 * **ЛКМ / перетаскивание** — установка курсора воспроизведения, перетаскивание хендлов обрезки или границ первого региона инпейнтинга (на нижней шкале).
@@ -41,7 +39,6 @@
 * **Средняя кнопка мыши + перетаскивание** — перемещение по зазумленной волне.
 * **Пробел (`Space`)** — Play / Stop для выделенной или последней активной ноды.
 
----
 
 ## Установка
 
@@ -61,7 +58,6 @@
 3. *(Для инпейнтинга в Stable Audio 3)* Установите всё необходимое для работы стандартного воркфлоу Stable Audio 3 из библиотеки ComfyUI (Templates) и установите дополнение [Stable Audio 3 Editing](https://github.com/pavel-zinchenko/comfyui-stable-audio-3-edit) через ComfyUI Manager либо вручную из репозитория.
 4. Перезапустите ComfyUI и обновите страницу в браузере (`Ctrl + F5`).
 
----
 
 ## Модели для Apollo (опционально)
 Если планируете пользоваться нодой **Apollo Audio Restore (44.1kHz)**:
@@ -69,11 +65,22 @@
 2. Скачайте официальный чекпоинт из репозитория [JusperLee/Apollo на Hugging Face](https://huggingface.co/JusperLee/Apollo) (или совместимые кастомные чекпоинты) и положите файл (`.bin` / `.pth` / `.ckpt`) в `ComfyUI/models/apollo/`.
 3. Выберите файл модели и подходящую архитектуру в настройках ноды: `Standard` — для официального чекпоинта, `Medium/Large` или `XL` — для кастомных.
 
+
+## Пример воркфлоу
+
+Готовый пример воркфлоу, показывающий работу **SA3 Inpaint / Stitch Region** и **SA3 Inpaint Composite (Lossless)** внутри сабграфа Stable Audio 3, находится в файле [`workflows/SA3_Inpaint_Stitch_Example.json`](workflows/SA3_Inpaint_Stitch_Example.json).
+
+* Просто перетащите `.json`-файл на холст ComfyUI, чтобы открыть его.
+* Внутри воркфлоу есть заметки со ссылками на скачивание моделей и путями их размещения.
+
+
 ## Авторство и лицензии
 * Код нод и интерфейса **ComfyUI-MultiForge** распространяется по лицензии **MIT License**.
 * Пакет `look2hear` взят из проекта [JusperLee/Apollo](https://github.com/JusperLee/Apollo) (Kai Li, Yi Luo — Tsinghua University / Tencent AI Lab) и распространяется по лицензии **CC BY-SA 4.0** (см. `look2hear/LICENSE`).
 
+
 ### Citation (Apollo)
+---
 ```bibtex
 @inproceedings{li2025apollo,
   title={Apollo: Band-sequence Modeling for High-Quality Music Restoration in Compressed Audio},
