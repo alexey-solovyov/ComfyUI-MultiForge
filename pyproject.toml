@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-multiforge"
-description = "Audio editing, waveform preview, and SA3 inpainting nodes for ComfyUI"
-version = "1.0.1"
+description = "Audio editing and restoration, waveform preview and Stable Audio 3 inpainting nodes for ComfyUI"
+version = "1.0.2"
 license = { file = "LICENSE" }
 dependencies = [
     "omegaconf",
